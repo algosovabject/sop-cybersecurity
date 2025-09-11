@@ -1,4 +1,4 @@
-# Cybersecurity for Humans  
+# Cybersecurity for Humans 🚨
 **Standard Operating Procedure (SOP) for Secure Use of Company Systems**  
 
 ## Overview
@@ -11,10 +11,12 @@ All company personnel using company systems, including but not limited to:
 - All access to company networks, cloud platforms, and applications 
 
 ## Why I wrote this: 
-To round out my technical writing portfolio with a concise, structured KB article—the type most companies rely on daily.
+To showcase my ability to translate policy-level security requirements into actionable, plain-language procedures for employees and contractors.
 
 ## What it demonstrates: 
-Ability to format in Markdown, write for multiple audiences, translate jargon into clear explanations, and provide glossary-style reference material.
+- Converting compliance frameworks (NIST) into usable daily practices.  
+- Structuring SOPs with accessibility and screen-reader compatibility in mind.  
+- Writing for diverse audiences across technical/non-technical roles.  
 
 ## Read here:  
 [SOP Cybersecurity](TS-SOP-Cybersecurity.pdf)
